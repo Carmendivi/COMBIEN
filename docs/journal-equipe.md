@@ -6,5 +6,5 @@
 | 2026-12-10 | Rolande | Created her member profile |
 | 2026-12-11 | Elie, Keith, Dimitri | Created their member profiles |
 | 2026-12-11 | Didi | Completed the team table in the README |
-
-|
+| 2026-12-19 | Didi | Added the product backlog |
+| 2026-12-19 | Dimitri | Added the development methodology and the team journal |
