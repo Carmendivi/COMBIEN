@@ -1,3 +1,3 @@
 Name:Elie
-Role:Product orner
+Role:Product owner
 Responsability:Requirement Analyste 
