@@ -1,23 +1,25 @@
-# Combien ?
+# Data
 
-A web application that helps people in Yaoundé know whether the price
-of a taxi or a motorcycle ride is fair.
+This folder contains the price data used by the Combien? application.
 
-## Project information
-- Course: ICT 2140 - Introduction to Software Engineering
-- Group number: 5
-- Project topic: Combien ? - Fair transport price checker
-- GitHub repository: https://github.com/Carmendivi/combien
-- Group leader: Ndi Mbarga Carmen Divina
+## Source
+Prices were collected through a WhatsApp questionnaire sent to residents of different neighborhoods in Yaoundé, and from personal knowledge of team members.
 
-## Team
-| SN | Name | Registration number | Team role | GitHub |
-|----|------|---------------------|-----------|--------|
-| 1 | Ndi Mbarga Carmen Divina | ICTU20251466 | Group Leader / Project Manager | Carmendivi |
-| 2 | Ndzie Akamba Emmanuelle Rolande | ICTU20261557 | Data Manager | Rolande12 |
-| 3 | Ze Elie Alexandre | ICTU20251710 | Requirements Analyst | ElieNoam01 |
-| 4 | Keith Mancho | ICTU20251737 | Technical Lead | keith-mancho |
-| 5 | Nwatsok Bryan Dimitry | ICTU20251500 | Process and Documentation Manager | Nwatsokbrayn-dotcom |
+We also interviewed some taxi and motorcycle drivers to get their point of view. From this, we found that motorcycles are restricted to certain zones: Yaoundé is divided into 7 subdivisional councils, and a driver from one subdivision is not allowed to pick up or drop off passengers in another.
 
-## Technologies
-Python, Flask, unittest
+## File: prix_yaounde.xlsx
+- Sheet Réponses: every answer received, with its source.
+- Sheet Résumé: the minimum and maximum price for each trip.
+
+## Columns
+- Départ: starting neighborhood
+- Destination: arrival neighborhood
+- Taxi min / Taxi max: price range by taxi (FCFA)
+- Moto min / Moto max: price range by motorcycle (FCFA)
+- Nb réponses: number of answers behind each price
+
+## Notes
+- Prices are in FCFA.
+- When only one price was given, min and max are equal.
+- Some prices still need to be confirmed by a second person.
+
