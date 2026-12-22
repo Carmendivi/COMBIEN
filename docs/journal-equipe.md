@@ -10,3 +10,4 @@
 | 2026-12-19 | Dimitri | Added the development methodology and the team journal
 | 2026-12-11 | Didi | Completed the team table in the README |
 | 2026-12-20 | Elie | Added requirements specification and feasibility analysis |
+| 2026-12-21 | Rolande | Added data folder documentation (data sources and `prix_yaounde.xlsx` description) |
