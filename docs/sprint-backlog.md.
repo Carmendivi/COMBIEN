@@ -1,0 +1,53 @@
+# Sprint Backlog
+
+The product backlog (docs/product-backlog.md) lists all the features of the product. This sprint backlog lists the tasks the team does during each sprint, who does them, and where they stand.
+
+## Sprint 1 - Team setup (week 1) - Done
+
+| ID | Task | Owner | Status |
+|----|------|-------|--------|
+| S1-1 | Create the GitHub repository | Didi | Done |
+| S1-2 | Invite the team members | Didi | Done |
+| S1-3 | Create the member profiles in docs/membres | All | Done |
+| S1-4 | Write the README with the team table | Didi | Done |
+| S1-5 | Choose the methodology and start the team journal | Dimitri | Done |
+
+## Sprint 2 - Requirements and design (weeks 2 and 3)
+
+Goal: define the requirements and design the system with UML.
+
+| ID | Task | Owner | Status |
+|----|------|-------|--------|
+| S2-1 | Write the requirements specification (docs/exigences.md), committed by Elie | Elie | Done |
+| S2-2 | Write the technical feasibility (docs/technical-feasibility.md) | Keith | In progress |
+| S2-3 | Add the price data as a CSV file (data/prix.csv) | Didi | Done |
+| S2-4 | Upload the price spreadsheet (prix_yaounde.xlsx), uploaded by Didi because the upload from Rolande's device failed | Didi | Done |
+| S2-5 | Write the data README and the data analysis | Rolande | To do |
+| S2-6 | Write the product backlog | Didi | Done |
+| S2-7 | Use case diagram | Elie | To do |
+| S2-8 | Class diagram | Keith | To do |
+| S2-9 | Sequence diagram 1 - view the fair price | Rolande | To do |
+| S2-10 | Sequence diagram 2 - propose a price | Dimitri | To do |
+| S2-11 | Sequence diagram 3 - log in and see former prices | Keith | To do |
+| S2-12 | Sequence diagram 4 - estimate a price | Didi | Done |
+| S2-13 | Sequence diagram 5 - adjust the price | Elie | To do |
+
+## Sprint 3 - Coding (weeks 4 and 5)
+
+Goal: build the application. The detailed tasks will be confirmed at the start of the sprint.
+
+| ID | Task | Owner | Status |
+|----|------|-------|--------|
+| S3-1 | src/data.py and its tests | Rolande | To do |
+| S3-2 | src/verdict.py and its tests | Elie | To do |
+| S3-3 | src/estimation.py, src/contributions.py and their tests | Didi | To do |
+| S3-4 | src/app.py and its tests | Keith | To do |
+| S3-5 | The pages in templates and static | Dimitri | To do |
+
+## Sprint 4 - Testing, deployment and presentation (week 6)
+
+| ID | Task | Owner | Status |
+|----|------|-------|--------|
+| S4-1 | Deploy the application online | Keith | To do |
+| S4-2 | Write the project report | All | To do |
+| S4-3 | Prepare the presentation (20 slides maximum) | Dimitri | To do |
